@@ -10,7 +10,7 @@ Welcome to the ISLR-Solution-Draft wiki!
 
 (d) Non of the model will work, because the irreducible error is too high.
 
-## Q2
+## **Q2**
 (a) regression problem, inference, n=500, p=3(profit, number of employees, industry)
 
 (b) classification problem, prediction, n=20, p=13(price charged for the product, marketing budget, competition price, and ten other variables)
