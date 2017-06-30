@@ -6,4 +6,6 @@ Welcome to the ISLR-Solution-Draft wiki!
 
 (b) A flexible statistical learning method is worse than an inflexible method, large number of predictors means a more flexible model should fit the true function better, but due to small number of observations, these observations may also introduces a lot of noises. So a relatively inflexible model will be better.
 
-(c) 
+(c) A flexible statistical learning method is better than an inflexible method. Relationship between the predictors and response is highly non-linear, which means that the increase of model flexibility will dramatically decrease the bias without variance increase too much.
+
+(d)
