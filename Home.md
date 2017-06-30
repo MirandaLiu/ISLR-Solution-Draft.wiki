@@ -8,4 +8,4 @@ Welcome to the ISLR-Solution-Draft wiki!
 
 (c) A flexible statistical learning method is better than an inflexible method. Relationship between the predictors and response is highly non-linear, which means that the increase of model flexibility will dramatically decrease the bias without variance increase too much.
 
-(d)
+(d) Non of the model will work, because the irreducible error is too high.
