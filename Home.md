@@ -16,3 +16,33 @@ Welcome to the ISLR-Solution-Draft wiki!
 (b) classification problem, prediction, n=20, p=13(price charged for the product, marketing budget, competition price, and ten other variables)
 
 (c) regression problem, prediction, n=weekly data for all of 2012, p=3(the % change in the US market, the % change in the British market, and the % change in the German market)
+
+## **Q3**
+(a) case 1: target: email spam or not - prediction
+            predictors: email sender address, email title
+    case 2: target: rain or not - prediction
+            predictors: temperature, season, humidity, cloudy
+    case 3: target: people going to buy the product or not - inference
+            predictors: recommendation channel, recommend frequency, gender, age, income, expenses
+
+(b) case 1: target: house price - prediction & inference
+            predictors: house size, unit level, balcony or not, room number, toilet number, region
+    case 2: target: product failure rate - inference
+            predictors: supplier, environment parameters
+    case 3: target: student score - inference
+            predictors: gender, age, study hours, IQ, EQ, mom's highest degree, dad's highest degree
+
+(c) case 1: target: find natural group of customers, based on different customers give them different product recommendation, could possibly increase their purchase probability
+    case 2: target: find natural group of products, can recommend similar product to same user
+    case 3: target: find natural group of credit card users, can be used in fraud detection. For users that unique to any group might be potential fraud case.
+
+
+ ## **Q5**    
+(a) very flexible approach can decrease the bias very quickly, to get closer to the real function faster, but it might overfit the data.
+    very less flexible approach can keep the variance at a lower level, but if the real function is a very complex function, the bias might be too high, which means the less flexible model cannot represent the real function very well.
+(b) if the increasing of model flexibility cause the MSE decrease dramatically, then a more flexible approach is preferable.
+(c) if the increasing of model flexibility cause the MSE decrease a little bit then increasing very quickly, then a less flexible model is more preferable
+
+ ## **Q6** 
+
+   
