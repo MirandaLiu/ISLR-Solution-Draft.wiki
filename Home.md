@@ -44,5 +44,10 @@ Welcome to the ISLR-Solution-Draft wiki!
 (c) if the increasing of model flexibility cause the MSE decrease a little bit then increasing very quickly, then a less flexible model is more preferable
 
  ## **Q6** 
+(a) the biggest difference between parametric model and non-parametric model is that for parametric model, we need to assume a formula for function f, the we just need to estimate the formula parameters instead of the f. But for non-parametric model, we are trying to estimate f without any assumed formula, so it can be fitted in to a wider range of shapes.
+(b) the advantage for parametric model is that it make the estimation problem much easier, cause estimate the formula parameter is much easier than find f.
+    the disadvantage for parametric model is that if our formula assumption is very different from the true function, then we won't get a good result.
+    the advantage for non-parametric model is that we don't need to make any formula assumption. They had the potential to accurately fit f a wider range of possible shapes of f.
+    the disadvantage for non-parametric model is that estimate is not become any easier, compare to parametric model, we need much larger data size to train the model.
 
-   
+  ## **Q7**   
