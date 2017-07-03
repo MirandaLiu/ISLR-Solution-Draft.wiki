@@ -51,3 +51,11 @@ Welcome to the ISLR-Solution-Draft wiki!
     the disadvantage for non-parametric model is that estimate is not become any easier, compare to parametric model, we need much larger data size to train the model.
 
   ## **Q7**   
+(a) obs1: Euclidean distance = sqrt((0-0)^2 + (3-0)^2 + (0-0)^2) = sqrt(9)
+    obs2: Euclidean distance = sqrt((2-0)^2 + (0-0)^2 + (0-0)^2) = sqrt(4)
+    obs3: Euclidean distance = sqrt((0-0)^2 + (1-0)^2 + (3-0)^2) = sqrt(10)
+    obs4: Euclidean distance = sqrt((0-0)^2 + (1-0)^2 + (2-0)^2) = sqrt(5)
+    obs5: Euclidean distance = sqrt((-1-0)^2 + (0-0)^2 + (1-0)^2) = sqrt(2)
+    obs6: Euclidean distance = sqrt((1-0)^2 + (1-0)^2 + (1-0)^2) = sqrt(3)
+
+(b) the prediction 
