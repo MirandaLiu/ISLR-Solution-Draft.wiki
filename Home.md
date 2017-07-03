@@ -40,22 +40,29 @@ Welcome to the ISLR-Solution-Draft wiki!
  ## **Q5**    
 (a) very flexible approach can decrease the bias very quickly, to get closer to the real function faster, but it might overfit the data.
     very less flexible approach can keep the variance at a lower level, but if the real function is a very complex function, the bias might be too high, which means the less flexible model cannot represent the real function very well.
+
 (b) if the increasing of model flexibility cause the MSE decrease dramatically, then a more flexible approach is preferable.
+
 (c) if the increasing of model flexibility cause the MSE decrease a little bit then increasing very quickly, then a less flexible model is more preferable
 
  ## **Q6** 
 (a) the biggest difference between parametric model and non-parametric model is that for parametric model, we need to assume a formula for function f, the we just need to estimate the formula parameters instead of the f. But for non-parametric model, we are trying to estimate f without any assumed formula, so it can be fitted in to a wider range of shapes.
+
 (b) the advantage for parametric model is that it make the estimation problem much easier, cause estimate the formula parameter is much easier than find f.
     the disadvantage for parametric model is that if our formula assumption is very different from the true function, then we won't get a good result.
     the advantage for non-parametric model is that we don't need to make any formula assumption. They had the potential to accurately fit f a wider range of possible shapes of f.
     the disadvantage for non-parametric model is that estimate is not become any easier, compare to parametric model, we need much larger data size to train the model.
 
   ## **Q7**   
-(a) obs1: Euclidean distance = sqrt((0-0)^2 + (3-0)^2 + (0-0)^2) = sqrt(9)
-    obs2: Euclidean distance = sqrt((2-0)^2 + (0-0)^2 + (0-0)^2) = sqrt(4)
-    obs3: Euclidean distance = sqrt((0-0)^2 + (1-0)^2 + (3-0)^2) = sqrt(10)
-    obs4: Euclidean distance = sqrt((0-0)^2 + (1-0)^2 + (2-0)^2) = sqrt(5)
-    obs5: Euclidean distance = sqrt((-1-0)^2 + (0-0)^2 + (1-0)^2) = sqrt(2)
-    obs6: Euclidean distance = sqrt((1-0)^2 + (1-0)^2 + (1-0)^2) = sqrt(3)
+(a) * obs1: Euclidean distance = sqrt((0-0)^2 + (3-0)^2 + (0-0)^2) = sqrt(9)
+*     obs2: Euclidean distance = sqrt((2-0)^2 + (0-0)^2 + (0-0)^2) = sqrt(4)
+*     obs3: Euclidean distance = sqrt((0-0)^2 + (1-0)^2 + (3-0)^2) = sqrt(10)
+*     obs4: Euclidean distance = sqrt((0-0)^2 + (1-0)^2 + (2-0)^2) = sqrt(5)
+*     obs5: Euclidean distance = sqrt((-1-0)^2 + (0-0)^2 + (1-0)^2) = sqrt(2)
+*     obs6: Euclidean distance = sqrt((1-0)^2 + (1-0)^2 + (1-0)^2) = sqrt(3)
 
-(b) the prediction 
+(b) the prediction is Green, because K=1, so the model will find the obs with smallest distance which is obs5, then assign the color to the predicted obs.
+
+(c) the prediction is Red, because K=3, so the model will find the 3 nearest obs based on Euclidean distance, which is obs2, obs5, obs6. The color for these 3 obs are Red, Green, Red. So it will pick the color with highest probability, which is Red.
+
+(d) we expect the best value for K is small, because the smaller the K is, the more flexible the model is. Since the boundary is highly non-linear, so we can expect that the best value for K is small.
